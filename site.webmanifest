@@ -1,12 +1,12 @@
 {
-  "short_name": "",
-  "name": "",
+  "short_name": "Vepo",
+  "name": "Vepo Polyester",
   "icons": [{
-    "src": "icon.png",
-    "type": "image/png",
-    "sizes": "192x192"
+    "src": "images/favicon.ico",
+    "type": "image/x-icon",
+    "sizes": "any"
   }],
-  "start_url": "/?utm_source=homescreen",
-  "background_color": "#fafafa",
-  "theme_color": "#fafafa"
+  "start_url": "/",
+  "background_color": "#dfe5ea",
+  "theme_color": "#dfe5ea"
 }
